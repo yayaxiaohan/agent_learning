@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+.venv/
+gemini3_uv/
+.env
+.adk/
+.DS_Store
+.vscode/
